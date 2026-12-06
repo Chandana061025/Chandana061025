@@ -30,28 +30,45 @@ I'm passionate about software development, programming, and exploring new techno
 
 **Tools:** Git, GitHub, VS Code
 
-## 🚀 My Projects
+## 🚀 Featured Projects
 
-### 1. Expense Tracker
-A web application for managing and tracking expenses.
+### 🧾 1. Expense Tracker
+A web-based application designed to help users manage, record, and track their daily expenses through a simple interface.
 
-[View Project](https://github.com/Chandana061025/expense-tracker)
+**Technologies:** React.js, JavaScript, HTML, CSS
 
-### 2. Loan Eligibility Prediction
-A machine learning project that predicts loan eligibility using a Decision Tree classification model.
+🔗 [GitHub Repository](https://github.com/Chandana061025/expense-tracker)
 
-[View Project](https://github.com/Chandana061025/Loan-Eligibility-Prediction)
+---
 
-### 3. Care Connect
-A healthcare platform designed to support accessible communication and connectivity.
+### 🏦 2. Loan Eligibility Prediction
+A Machine Learning project that predicts loan eligibility using applicant information and a Decision Tree classification algorithm.
 
-[View Project](https://github.com/Chandana061025/Care-Connect)
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Machine Learning
 
-### 4. Multi-Agent Sports Performance Analyzer
-A sports analytics project for player performance evaluation and prediction.
+🔗 [GitHub Repository](https://github.com/Chandana061025/Loan-Eligibility-Prediction) | [Live Demo](https://chandana061025.github.io/Loan-Eligibility-Prediction/)
 
-[View My GitHub](https://github.com/Chandana061025)
+---
 
+### 🏥 3. Care Connect
+A healthcare platform designed to improve accessibility and communication through digital connectivity and user-friendly features.
+
+**Technologies:** Next.js, TypeScript, Tailwind CSS, Firebase, MongoDB, WebRTC, Twilio
+
+🔗 [GitHub Repository](https://github.com/Chandana061025/Care-Connect)
+
+---
+
+### ⚽ 4. Multi-Agent Sports Performance Analyzer
+A sports analytics project focused on player performance evaluation and prediction across football, basketball, and cricket.
+
+**Technologies:** Python, Flask, Pandas, NumPy, Scikit-learn, MySQL, HTML, CSS, JavaScript
+
+🔗 [GitHub Repository](https://github.com/Chandana061025/Multi-Agent-Sports-Performance-Analyzer)
+
+---
+
+⭐ *I enjoy building practical projects and continuously improving my development skills through hands-on experience.*
 ## 💼 Internship Experience
 
 **Generative AI Intern – NSIC**
