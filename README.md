@@ -86,11 +86,4 @@ Geethanjali College of Engineering and Technology | 2023–2027
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Chandana061025&layout=compact&theme=tokyonight)
 
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Chandana061025&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Chandana061025&layout=compact&theme=tokyonight)
-
 ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
