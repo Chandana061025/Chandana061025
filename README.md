@@ -40,6 +40,8 @@ A web-based application designed to help users manage, record, and track their d
 
 🔗 [GitHub Repository](https://github.com/Chandana061025/expense-tracker)
 
+![Expense Tracker Dashboard](home.webp)
+
 ---
 
 ### 🏦 2. Loan Eligibility Prediction
