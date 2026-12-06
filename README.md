@@ -1,3 +1,4 @@
+![G Sri Chandana - Portfolio](banner.png)
 ![My Banner](banner.png)
 # Hi, I'm G. Sri Chandana! 👋
 
