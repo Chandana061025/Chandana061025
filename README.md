@@ -6,10 +6,16 @@ Welcome to my GitHub profile! I'm an aspiring software professional passionate a
 
 ## 👩‍💻 About Me
 
-- 🎓 Pursuing B.Tech in Data Science at Geethanjali College of Engineering and Technology.
-- 💡 Interested in Software Development, Machine Learning, and emerging technologies.
-- 🌱 Currently strengthening my programming and problem-solving skills.
-- 🤝 Always eager to learn, explore, and collaborate on new projects.
+I'm **G. Sri Chandana**, a final-year B.Tech student specializing in Computer Science and Engineering (Data Science) at Geethanjali College of Engineering and Technology.
+
+I'm passionate about software development, programming, and exploring new technologies. I enjoy turning ideas into practical solutions through coding and continuous learning.
+
+- 🎓 B.Tech in Computer Science and Engineering (Data Science)
+- 💻 Strong foundation in Python, Java, SQL, and OOP
+- 🤖 Interested in Machine Learning and Software Development
+- 🚀 Generative AI Intern at NSIC
+- 🌱 Continuously improving my technical and problem-solving skills
+- 🎯 Aspiring Software Engineer
 
 ## 🛠️ Technical Skills
 
